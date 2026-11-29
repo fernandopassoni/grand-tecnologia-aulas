@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aula em português sobre a invenção do rádio, com vídeo e questionário interativo para crianças.">
+<title>Quem inventou o rádio? · Grand Tecnologia</title>
+<style>
+:root{color-scheme:light;--bg:#eff3f5;--paper:#fff;--ink:#192a37;--dim:#485c66;--line:#d7e0e3;--brand:#095e55;--wash:#e0f1eb;--navy:#111e2a;--mint:#99edd0;--font:system-ui,"Aptos",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.25rem}
+body{margin:0;color:var(--ink);background:var(--bg);font:1rem/1.56 var(--font)}
+h1,h2,h3,p{margin:0}
+a{color:var(--brand);text-underline-offset:.18em}
+button,textarea{font:inherit}
+button,summary{cursor:pointer}
+:focus-visible{outline:3px solid #148472;outline-offset:3px}
+[hidden]{display:none!important}
+.container{width:min(100% - 3rem,72rem);margin-inline:auto}
+.bar{position:sticky;top:0;z-index:10;border-bottom:1px solid #3d6977;background:#174553;color:#f3fbfc}
+.bar .container{display:flex;align-items:center;gap:clamp(.75rem,2.5vw,2rem);min-height:5.25rem;padding-block:.55rem}
+.grand-brand{display:inline-grid;flex:none;justify-items:center;gap:.25rem;color:inherit;text-align:center;font-family:"Avenir Next",Avenir,var(--font);font-size:.875rem;font-weight:600;line-height:1.2}
+.grand-brand{text-decoration:none}
+.grand-brand:hover span{text-decoration:underline}
+.grand-brand img{display:block;width:2.55rem;height:auto}
+.bar-title{min-width:0;color:inherit;font-size:clamp(.9rem,2.3vw,1.25rem);font-weight:750;line-height:1.2}
+.bar nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.bar nav a{color:var(--brand);font-size:.9rem;text-decoration:none;font-weight:700}
+.bar nav a:hover{text-decoration:underline}
+.hero{padding:2.7rem 0 2.45rem;background:var(--navy);color:white}
+.eyebrow{color:var(--mint);font-weight:750;font-size:.89rem;margin-bottom:.4rem}
+h1{max-width:58rem;font-size:clamp(2.35rem,6.5vw,4.35rem);letter-spacing:-.06em;line-height:1.04}
+.hero p:last-child{max-width:41rem;margin-top:.95rem;color:#d4e3e9;font-size:clamp(1rem,2vw,1.14rem)}
+.lecture{width:100%}
+.card{border:1px solid var(--line);border-radius:1rem;background:var(--paper)}
+.player{width:100%;overflow:hidden;background:#0c1723}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#0c1723}
+.player-error{margin:0 1rem 1rem;padding:.7rem .8rem;background:#fff3e9;border:1px solid #edc6a8;border-radius:.5rem}
+.index{padding:1rem;margin-block-start:1.35rem}
+.index h2{font-size:1.11rem;letter-spacing:-.015em;margin:0 .32rem .45rem}
+.index ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.25rem .55rem;list-style:none;margin:0;padding:0}
+.index button{display:grid;grid-template-columns:2.7rem 1fr;align-items:start;gap:.45rem;border:0;border-radius:.45rem;background:none;color:var(--ink);width:100%;padding:.48rem .32rem;font-size:.89rem;text-align:left}
+.index button:hover,.index button[aria-current=true]{background:var(--wash)}
+.index button[aria-current=true]{font-weight:730}
+.index time{color:var(--brand);font-variant-numeric:tabular-nums;font-weight:700}
+.quiz{padding:3rem 0 3.3rem}
+.quiz-head{margin-bottom:1rem}
+.quiz-head h2{font-size:clamp(1.95rem,5vw,2.7rem);line-height:1.14;letter-spacing:-.045em}
+.quiz-head p{margin-top:.43rem;color:var(--dim)}
+.subheading{font-size:1.18rem;margin:1.15rem 0 .65rem}
+.progress-line{margin-bottom:.85rem;display:flex;align-items:center;gap:.9rem;color:var(--dim);font-size:.875rem}
+progress{appearance:none;flex:1;height:.52rem;border:0;border-radius:1rem;overflow:hidden;background:#dbe6e7;accent-color:var(--brand)}
+progress::-webkit-progress-bar{background:#dbe6e7}
+progress::-webkit-progress-value{background:var(--brand);border-radius:1rem}
+progress::-moz-progress-bar{background:var(--brand);border-radius:1rem}
+.questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+.question{min-width:0;margin:0;padding:1.05rem 1.15rem}
+.question legend{float:left;width:100%;padding:0;margin-bottom:.8rem;font-weight:720;line-height:1.4}
+.question legend+*{clear:both}
+.q-num{display:block;color:var(--brand);font-size:.86rem;font-weight:760;margin-bottom:.28rem}
+.choices{display:grid;gap:.45rem}
+.choice{display:flex;align-items:start;gap:.55rem;padding:.45rem .56rem;border:1px solid var(--line);border-radius:.45rem;cursor:pointer}
+.choice:has(input:checked){background:var(--wash);border-color:#92cabc}
+.choice input{margin:.31rem 0 0;flex:none;accent-color:var(--brand)}
+.feedback{margin-top:.7rem;border-radius:.45rem;background:var(--wash);padding:.55rem .68rem;font-size:.92rem}
+.question[data-result=wrong] .feedback{background:#fff2ee;color:#762b25}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .8rem;margin-top:1.05rem}
+.action{background:var(--brand);border:1px solid var(--brand);color:white;border-radius:.57rem;padding:.61rem .87rem;font-weight:700}
+.action:hover{background:#034b43}
+.action.outline{background:transparent;color:var(--brand)}
+.action.outline:hover{background:var(--wash)}
+#resultado{font-weight:690}
+section[id]{scroll-margin-top:1rem}
+.sources{border-top:1px solid var(--line);padding-block:1rem 1.8rem;font-size:.9rem;color:var(--dim)}
+.sources p+p{margin-top:.3rem}
+@media(max-width:810px){.index ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.container{width:calc(100% - 2rem)}.bar nav{gap:.65rem}.hero{padding:2rem 0}.questions,.index ol{grid-template-columns:1fr}.quiz{padding-top:2rem}}
+@media(max-width:320px){html{scroll-padding-top:7.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="container">
+  <a class="grand-brand" href="index.html" aria-label="Grand Tecnologia — início da aula">
+    <img src="logo-mark.png" alt="" width="48" height="43"><span>Grand Tecnologia</span>
+  </a>
+  <p class="bar-title">Curiosidades da Tecnologia para crianças</p>
+</div></header>
+<main>
+  <div class="hero"><div class="container">
+    <p class="eyebrow">Tecnologia para crianças</p>
+    <h1>Quem inventou o rádio?</h1>
+    <p>Como uma mensagem consegue viajar sem fios? Conheça os experimentos de Heinrich Hertz e Guglielmo Marconi e descubra como o rádio chegou ao público.</p>
+  </div></div>
+  <section id="video" class="lecture" aria-label="Vídeo da aula">
+    <div class="player">
+      <video id="video-aula" src="quem-inventou-o-radio-pt-br.mp4" controls controlslist="nodownload" preload="metadata" playsinline
+        aria-label="Vídeo sobre a invenção do rádio com narração de Francisca Neural e legendas em português do Brasil" poster="capa.jpg">
+        Seu navegador precisa oferecer suporte a vídeo MP4.
+      </video>
+      <p id="erro-video" class="player-error" role="alert" hidden>O vídeo não pôde ser carregado. Atualize a página para tentar novamente.</p>
+    </div>
+    <aside class="container card index" aria-labelledby="titulo-capitulos">
+      <h2 id="titulo-capitulos">Capítulos do vídeo</h2>
+      <ol>
+        <li><button type="button" data-time="0" aria-current="true"><time datetime="PT0S">0:00</time><span>De onde veio o rádio?</span></button></li>
+        <li><button type="button" data-time="14.75"><time datetime="PT14.75S">0:14</time><span>Uma invenção com vários pioneiros</span></button></li>
+        <li><button type="button" data-time="19.25"><time datetime="PT19.25S">0:19</time><span>Heinrich Hertz e as ondas de rádio</span></button></li>
+        <li><button type="button" data-time="27.70"><time datetime="PT27.70S">0:27</time><span>Guglielmo Marconi e os sinais sem fio</span></button></li>
+        <li><button type="button" data-time="42.40"><time datetime="PT42.40S">0:42</time><span>O rádio chega ao público</span></button></li>
+      </ol>
+    </aside>
+  </section>
+
+  <section id="questionario" class="container quiz" aria-labelledby="titulo-quiz">
+    <div class="quiz-head">
+      <div>
+        <h2 id="titulo-quiz">Questionário</h2>
+        <p>Responda às oito questões e confira as explicações.</p>
+      </div>
+    </div>
+    <form id="form-quiz">
+      <h3 class="subheading">Múltipla escolha</h3>
+      <div class="progress-line">
+        <span id="respondidas">0 de 8 respondidas</span>
+        <progress id="progresso" max="8" value="0" aria-label="Questões de múltipla escolha respondidas"></progress>
+      </div>
+      <div class="questions">
+        <fieldset class="card question" data-answer="1">
+          <legend><span class="q-num">Questão 1</span>Quando começou a história contada no vídeo?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q1" value="0" required><span>No começo do século XVIII.</span></label>
+            <label class="choice"><input type="radio" name="q1" value="1"><span>No fim do século XIX.</span></label>
+            <label class="choice"><input type="radio" name="q1" value="2"><span>No fim do século XX.</span></label>
+            <label class="choice"><input type="radio" name="q1" value="3"><span>No início do século XXI.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Os experimentos com ondas de rádio e sinais sem fio ganharam impulso no fim do século XIX.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="3">
+          <legend><span class="q-num">Questão 2</span>Como o vídeo explica a origem do rádio?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q2" value="0" required><span>Uma pessoa criou o rádio já com música e notícias.</span></label>
+            <label class="choice"><input type="radio" name="q2" value="1"><span>O rádio nasceu quando a primeira estação entrou no ar.</span></label>
+            <label class="choice"><input type="radio" name="q2" value="2"><span>O primeiro aparelho surgiu pronto numa fábrica.</span></label>
+            <label class="choice"><input type="radio" name="q2" value="3"><span>Várias pessoas contribuíram com descobertas e invenções.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Hertz e Marconi contribuíram em etapas diferentes, dos experimentos com ondas à comunicação sem fio.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="0">
+          <legend><span class="q-num">Questão 3</span>O que Heinrich Hertz mostrou em seus experimentos?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q3" value="0" required><span>Que as ondas de rádio existiam.</span></label>
+            <label class="choice"><input type="radio" name="q3" value="1"><span>Que os fios de telefone eram feitos de cobre.</span></label>
+            <label class="choice"><input type="radio" name="q3" value="2"><span>Que era possível gravar música em discos.</span></label>
+            <label class="choice"><input type="radio" name="q3" value="3"><span>Que uma emissora podia funcionar dia e noite.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Hertz conseguiu produzir e captar ondas de rádio no laboratório.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="2">
+          <legend><span class="q-num">Questão 4</span>O que significa captar uma onda de rádio?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q4" value="0" required><span>Fazer a onda sair do aparelho.</span></label>
+            <label class="choice"><input type="radio" name="q4" value="1"><span>Aumentar o volume antes de ligar o rádio.</span></label>
+            <label class="choice"><input type="radio" name="q4" value="2"><span>Receber ou detectar a onda.</span></label>
+            <label class="choice"><input type="radio" name="q4" value="3"><span>Transformar a antena em um fio de telefone.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Captar uma onda é perceber que ela chegou, como faz um receptor de rádio.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="0">
+          <legend><span class="q-num">Questão 5</span>Qual foi a contribuição de Guglielmo Marconi destacada no vídeo?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q5" value="0" required><span>Desenvolveu um sistema para enviar sinais sem fio.</span></label>
+            <label class="choice"><input type="radio" name="q5" value="1"><span>Demonstrou sozinho que as ondas de rádio existiam.</span></label>
+            <label class="choice"><input type="radio" name="q5" value="2"><span>Abriu a emissora KDKA em Pittsburgh.</span></label>
+            <label class="choice"><input type="radio" name="q5" value="3"><span>Inventou um aparelho para gravar discos.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Marconi desenvolveu equipamentos que usavam ondas de rádio para enviar sinais a distância.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="3">
+          <legend><span class="q-num">Questão 6</span>Em 1895, o que Marconi já estava fazendo?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q6" value="0" required><span>Apresentando um programa musical pelo rádio.</span></label>
+            <label class="choice"><input type="radio" name="q6" value="1"><span>Lendo resultados de eleições numa emissora.</span></label>
+            <label class="choice"><input type="radio" name="q6" value="2"><span>Vendendo rádios para ouvir notícias em casa.</span></label>
+            <label class="choice"><input type="radio" name="q6" value="3"><span>Testando seu sistema de comunicação sem fio.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Em 1895, Marconi já experimentava enviar sinais a distância sem cabos entre os aparelhos.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="1">
+          <legend><span class="q-num">Questão 7</span>Qual emissora transmitiu notícias em Pittsburgh em 1920?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q7" value="0" required><span>BBC.</span></label>
+            <label class="choice"><input type="radio" name="q7" value="1"><span>KDKA.</span></label>
+            <label class="choice"><input type="radio" name="q7" value="2"><span>Rádio Nacional.</span></label>
+            <label class="choice"><input type="radio" name="q7" value="3"><span>Rádio América.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>Em 1920, a KDKA, de Pittsburgh, nos Estados Unidos, transmitiu resultados de uma eleição.</p>
+        </fieldset>
+        <fieldset class="card question" data-answer="2">
+          <legend><span class="q-num">Questão 8</span>O que uma emissora de rádio permite que pessoas em lugares diferentes façam?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="q8" value="0" required><span>Enviem todas as notícias por um cabo compartilhado.</span></label>
+            <label class="choice"><input type="radio" name="q8" value="1"><span>Ouçam o programa só ao lado da antena.</span></label>
+            <label class="choice"><input type="radio" name="q8" value="2"><span>Recebam a mesma transmissão em seus aparelhos.</span></label>
+            <label class="choice"><input type="radio" name="q8" value="3"><span>Gravem a transmissão sem precisar captar o sinal.</span></label>
+          </div>
+          <p class="feedback" hidden><strong></strong>A antena da emissora transmite o sinal, que pode ser captado por muitos rádios ao mesmo tempo.</p>
+        </fieldset>
+      </div>
+      <div class="actions">
+        <button class="action" type="submit">Corrigir múltipla escolha</button>
+        <p id="resultado" role="status"></p>
+      </div>
+      <div class="actions"><button class="action outline" type="reset">Limpar todas as respostas</button></div>
+    </form>
+  </section>
+</main>
+<footer class="container sources">
+  <p>Vídeo original da <a href="https://www.youtube.com/watch?v=c_kE228zSwI&amp;list=PLEp6HdXIBkhosbitwAnPWuLgZPIb-_qFH&amp;index=2">LearningMole no YouTube</a>.</p>
+  <p>Referências históricas da <a href="https://sova.si.edu/record/nmah.ac.0055">Smithsonian Institution</a> e do <a href="https://its.ntia.gov/this-month-in-its-history/november-1920">Institute for Telecommunication Sciences</a>.</p>
+</footer>
+<script>
+const player = document.querySelector('#video-aula');
+const chapterButtons = Array.from(document.querySelectorAll('[data-time]'));
+const videoError = document.querySelector('#erro-video');
+
+function markChapter() {
+  let active = chapterButtons[0];
+  for (const button of chapterButtons) {
+    if (Number(button.dataset.time) <= player.currentTime + 0.05) active = button;
+  }
+  for (const button of chapterButtons) {
+    if (button === active) button.setAttribute('aria-current', 'true');
+    else button.removeAttribute('aria-current');
+  }
+}
+
+function showVideoError() {
+  videoError.hidden = false;
+  for (const button of chapterButtons) button.disabled = true;
+}
+
+player.addEventListener('error', showVideoError);
+if (player.error) showVideoError();
+player.addEventListener('timeupdate', markChapter);
+player.addEventListener('seeked', markChapter);
+player.addEventListener('contextmenu', event => event.preventDefault());
+
+for (const button of chapterButtons) {
+  button.addEventListener('click', () => {
+    player.currentTime = Number(button.dataset.time);
+    markChapter();
+    player.play().catch(() => {});
+  });
+}
+
+const quiz = document.querySelector('#form-quiz');
+const objective = Array.from(quiz.querySelectorAll('[data-answer]'));
+const progress = document.querySelector('#progresso');
+const count = document.querySelector('#respondidas');
+const result = document.querySelector('#resultado');
+
+function updateProgress() {
+  const answered = objective.filter(question => question.querySelector('input:checked')).length;
+  progress.value = answered;
+  count.textContent = `${answered} de ${objective.length} respondidas`;
+}
+
+function hideFeedback(question) {
+  delete question.dataset.result;
+  question.querySelector('.feedback').hidden = true;
+}
+
+quiz.addEventListener('change', event => {
+  if (event.target.type !== 'radio') return;
+  hideFeedback(event.target.closest('[data-answer]'));
+  result.textContent = '';
+  updateProgress();
+});
+
+quiz.addEventListener('submit', event => {
+  event.preventDefault();
+  let score = 0;
+  for (const question of objective) {
+    const correct = question.querySelector('input:checked')?.value === question.dataset.answer;
+    score += Number(correct);
+    question.dataset.result = correct ? 'right' : 'wrong';
+    const feedback = question.querySelector('.feedback');
+    feedback.querySelector('strong').textContent = correct ? 'Correto. ' : 'Incorreto. ';
+    feedback.hidden = false;
+  }
+  result.textContent = `Você acertou ${score} de ${objective.length} questões de múltipla escolha.`;
+});
+
+quiz.addEventListener('reset', () => {
+  for (const question of objective) hideFeedback(question);
+  result.textContent = '';
+  setTimeout(updateProgress, 0);
+});
+
+updateProgress();
+</script>
+</body>
+</html>
